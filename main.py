@@ -1,5 +1,8 @@
 """Minimum spanning tree solver (Kruskal + union-find).
 
+Revision note: exact integer arithmetic throughout, so totals past
+2**63 stay correct; disconnected graphs report -1, never a partial sum.
+
 Reads one undirected weighted graph and writes the total weight of its
 minimum spanning tree, or -1 when the graph is not connected.
 
